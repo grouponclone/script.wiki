@@ -18,5 +18,5 @@ Dealphp is 100%  open source script, when you buy Dealphp You get
 3. Free updates of V 5.x series
 If you have any questions,feel free to ask
  
-http://dealphp.com/groupon-clone.htmlfeatures can be checked here Groupon clone features
+http://dealphp.com/groupon-clone.html features can be checked here Groupon clone features
 http://dealphp.com/demo.html can be taken from here  Groupon clone demo
